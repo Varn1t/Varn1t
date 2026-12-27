@@ -1,7 +1,7 @@
 ![](https://capsule-render.vercel.app/api?type=waving&color=7B2FBE&height=100&section=header)
 
 # 💫 About Me:
-🔭 AIML Intern at ITG Telematics, working on computer vision and document AI<br><br>👯 Down to collaborate on AI/ML projects, hackathons, or anything where data meets a real problem worth solving<br><br>🤝 Interested in learning from and working with people in advanced Machine Learning, MLOps, Deep Learning, and scalable AI systems<br><br>🔎 Deep in production computer vision and document AI right now: object tracking, OCR and vision-language models, and document Q&A that doesn't hallucinate every other sentence<br><br>💬 Hit me up about Python, ML pipelines, RAG systems, LangGraph, LangChain, computer vision, object detection & tracking, OCR, data cleaning, or just bouncing around project ideas<br><br>⚡ Fun fact: I've built a 10-agent EDA pipeline, a RAG chatbot with zero API cost, a traffic system that actually predicts congestion, and a fully containerised agentic MLOps pipeline — still not satisfied 🚀
+🔭 AIML Engineer at Maaze, working on computer vision and document AI<br><br>👯 Down to collaborate on AI/ML projects, hackathons, or anything where data meets a real problem worth solving<br><br>🤝 Interested in learning from and working with people in advanced Machine Learning, MLOps, Deep Learning, and scalable AI systems<br><br>🔎 Deep in production computer vision and document AI right now: object tracking, OCR and vision-language models, and document Q&A that doesn't hallucinate every other sentence<br><br>💬 Hit me up about Python, ML pipelines, RAG systems, LangGraph, LangChain, computer vision, object detection & tracking, OCR, data cleaning, or just bouncing around project ideas<br><br>⚡ Fun fact: I've built a 10-agent EDA pipeline, a RAG chatbot with zero API cost, a traffic system that actually predicts congestion, and a fully containerised agentic MLOps pipeline — still not satisfied 🚀
 
 [![Portfolio](https://img.shields.io/badge/portfolio-7B2FBE?style=for-the-badge&logo=About.me&logoColor=white)](https://varn1t.github.io/)
 
@@ -9,7 +9,7 @@
 
 # 💼 Experience
 
-### AIML Intern · ITG Telematics · Aug 2026 – present
+### AIML Engineer · MAAZE · Aug 2026 – present
 - **Computer vision:** object detection and tracking on video
 - **Document AI:** OCR and vision-language models for pulling information out of documents
 
